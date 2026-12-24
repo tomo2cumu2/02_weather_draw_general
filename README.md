@@ -2,6 +2,16 @@
 
 Google Colab上で気象庁MGDSST海面水温またはERA5地上2 m気温を背景にし、ERA5の10 m風を重ねた地図画像を作成するNotebookです。地図ごとに背景データや表示範囲を設定し、PNGを出力します。
 
+## 出力例
+
+![広域画像と詳細画像](sample_image_s.jpg)
+
+- 観測日時：2024年6月12日 09:00 JST（2024年6月12日 0:00 UTC）
+- データ取得日時：2026年12月23日 JST
+- 提供：気象庁（日別海面水温）
+- 　　　C3S（風・気温）
+  - Copernicus Climate Change Service（C3S）のERA5 hourly data on single levels from 1940 to presentを使用して、本プログラムで作成した図です。DOI: 10.24381/cds.adbb2d47。欧州委員会およびECMWFは、本データを含む情報の利用について責任を負いません。
+
 ## 実装済みの機能
 
 - `DETAIL` と `WIDE` の複数範囲を設定し、地図ごとに `SST` / `TEMP` を選択
